@@ -1,5 +1,7 @@
 # Most Recommended Books API and MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-richardreeze-mrb-api-833839fb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-richardreeze-mrb-api-833839fb)
+
 Public integration files for [Most Recommended Books](https://mostrecommendedbooks.com), a read-only database of verified book recommendations from notable people, consensus best-of lists, series reading orders, and book summaries.
 
 ## Endpoints
